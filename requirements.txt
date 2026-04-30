@@ -1,0 +1,5 @@
+numpy>=1.21.0
+matplotlib>=3.5.0
+mido>=1.2.10
+sounddevice>=0.4.4
+soundfile>=0.10.0
